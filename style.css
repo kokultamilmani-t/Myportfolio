@@ -98,3 +98,15 @@ footer {
     }
 
 }
+.project-card {
+    background: white;
+    padding: 20px;
+    margin: 20px auto;
+    max-width: 500px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px #cccccc;
+}
+
+.project-card h3 {
+    color: #2563eb;
+}
